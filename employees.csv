@@ -1,0 +1,8 @@
+employee_id,name,department,salary,total_amount,location_id
+1,John Doe,IT,75000,1200,101
+2,Jane Smith,HR,65000,900,102
+3,Emily Johnson,IT,80000,1500,101
+4,Michael Brown,Sales,55000,700,103
+5,Linda Davis,HR,62000,850,102
+6,David Wilson,Finance,90000,2000,104
+7,Susan Taylor,Sales,58000,750,103

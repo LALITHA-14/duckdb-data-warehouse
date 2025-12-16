@@ -1,0 +1,6 @@
+location_id,borough,zone,service_zone
+1,Manhattan,Zone A,Yellow
+2,Brooklyn,Zone B,Yellow
+3,Queens,Zone C,Yellow
+4,Bronx,Zone D,Yellow
+5,Staten Island,Zone E,Yellow
